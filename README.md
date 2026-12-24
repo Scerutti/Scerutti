@@ -1,162 +1,54 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+# Hi, I'm Sebastián Cerutti 👋
 
-<p align="left">
-My name is <b>Sebastián Cerutti</b> and I'm a <b>Mid-Level Full-Stack Software Engineer</b> based in Argentina 🇦🇷
-</p>
+**Full-Stack Software Engineer** · 4.5+ years of experience · Entre Ríos, Argentina
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-scerutti.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cerutti-sebasti%C3%A1ng/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:softsys95@gmail.com)
 
-<h2 align="left">About me</h2>
+## About Me
 
-<p align="left">
-Currently working as a <b>Software Engineer at ITsynch</b>, developing and maintaining production web applications focused on stability, performance, and clean UX.<br><br>
+I'm a Full-Stack Software Engineer with **4.5+ years of experience** building reliable, maintainable web applications across modern TypeScript ecosystems and enterprise .NET platforms.
 
-Previously, I worked as a <b>Full-Stack Developer at Proguide Global Services</b>, contributing to scalable platforms and AI-driven web solutions.<br><br>
+- 💼 Currently working full-time as a **Software Engineer at ITsynch**, developing and maintaining production web applications focused on stability, performance, and clean UX.
+- 🚀 In parallel, building software products at **[HREF Digital Solutions](https://github.com/hrefsolutions)**, including platform backend services (**HREF Core**) and commercial systems (**HREF POS**).
+- 🧭 Previously **Full-Stack Developer at Proguide Global Services**, contributing to scalable web platforms and AI-driven solutions.
+- 🎓 Pursuing a **B.S. in Information Systems** (*Licenciatura en Sistemas de Información*) at **UADER — FCyT** (Concepción del Uruguay).
 
-My main focus is building reliable applications using:<br>
-<b>React, Next.js, TypeScript, Node.js, NestJS</b>, and databases such as <b>MongoDB</b> and <b>PostgreSQL</b>.<br><br>
+### Engineering Focus
 
-I’m especially strong at:<br>
-✔ Bug fixing & debugging complex flows<br>
-✔ Writing clean, maintainable modular code<br>
-✔ Automated testing with <b>Jest</b> and <b>React Testing Library</b><br>
-✔ Improving legacy systems and reducing technical debt<br><br>
+- **Architecture & Backend:** Modular APIs, Clean Architecture / DDD, relational & document data modeling, and OpenAPI-typed contracts.
+- **Reliability & Legacy Modernization:** Debugging complex production flows, reducing technical debt, and evolving enterprise systems safely.
+- **Quality & Testing:** Automated unit and integration testing with **Jest**, **Vitest**, **React Testing Library**, **xUnit**, and **Testcontainers**.
+- **Product Delivery:** End-to-end ownership from UI/UX to containerized deployments.
 
-📌 <b>Open to freelance opportunities</b>: React bug fixing • Landing pages • MVP development • Full-Stack features<br><br>
+## Featured Work
 
-💡 Always learning, improving, and open to exciting projects. Let’s connect! 😊
-</p>
+### Personal Project
 
----
+- **[AutoCar](https://github.com/Scerutti/autocar)** · [Live App](https://autocar-xi.vercel.app)  
+  Offline-first vehicle maintenance PWA for tracking service reminders by mileage or date, fuel consumption, expense analytics, Web Push notifications, and PDF service-history exports.  
+  `Next.js` · `TypeScript` · `Tailwind CSS` · `Firebase` · `Web Push` · `Vitest`
 
-<br clear="both">
+### Products at [HREF Digital Solutions](https://github.com/hrefsolutions)
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/cerutti-sebasti%C3%A1ng/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="https://www.instagram.com/sebacrtt/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo" />
-  </a>
-  <a href="https://www.discordapp.com/users/701523460051959828" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo" />
-  </a>
-</div>
+- **[HREF Core](https://github.com/hrefsolutions/Core)**  
+  Core identity, RBAC, and multi-application management REST API powering the HREF product suite — featuring RSA JWT signing, Scalar/OpenAPI documentation, and PostgreSQL integration tests with Testcontainers.  
+  `C#` · `.NET 10` · `NHibernate` · `PostgreSQL` · `Docker` · `xUnit`
 
----
+- **[HREF Core Backoffice](https://github.com/Scerutti/back-office)**  
+  Admin web console for managing applications, users, role-permission matrices, active sessions, and email templates against the `Href.Core` OpenAPI contract.  
+  `Next.js` · `TypeScript` · `Tailwind CSS` · `shadcn/ui` · `OpenAPI`
 
-<h2 align="left">Featured Projects</h2>
+- **HREF POS** *(private product)*  
+  Point-of-sale commercial platform built with **C# / .NET** under [@hrefsolutions](https://github.com/hrefsolutions).
 
-<p align="left">
-📦 <b>Basic Functions</b> — npm library with TypeScript utilities<br>
-🔐 <b>Auth Login</b> — robust authentication system<br>
-📝 <b>Task-List App</b> — task organizer built with Redux + TypeScript<br>
-</p>
+## Tech Stack
 
----
-
-<h2 align="left">Tech Stack</h2>
-
-<p align="left">
-A mix of modern Full-Stack development and enterprise systems experience:
-</p>
-
----
-
-### 💻 Languages
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="42" alt="typescript" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="javascript" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="42" alt="csharp" />
-  <img width="14" />
-
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" height="42" alt="java" />
-</div>
-
----
-
-### 🎨 Frontend
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="42" alt="react" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="42" alt="nextjs" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="42" alt="angularjs" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="42" alt="tailwind" />
-</div>
-
----
-
-### ⚙️ Backend & Frameworks
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="42" alt="nodejs" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="42" alt="nestjs" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="42" alt=".net" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="42" alt="spring" />
-</div>
-
----
-
-### 🗄️ Databases
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="42" alt="mongodb" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="42" alt="postgresql" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="42" alt="sqlserver" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="42" alt="oracle" />
-</div>
-
----
-
-### 🧪 Testing & Tooling
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="42" alt="jest" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="42" alt="docker" />
-  <img width="14" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="42" alt="githubactions" />
-</div>
-
----
-
-### 🏢 Enterprise / Legacy Experience
-
-<p align="left">
-✔ NHibernate • SQL Server • Oracle • AngularJS modernization<br>
-Comfortable working with large-scale legacy systems while maintaining clean code practices.
-</p>
-
-
----
-
-<div align="center">
-  <a href="https://open.spotify.com/user/69flosrx8tr7fb968tyuu54jb">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=69flosrx8tr7fb968tyuu54jb&count=5" alt="Spotify recently played" />
-  </a>
-</div>
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-111827?style=flat-square&logo=shadcnui&logoColor=white) ![AngularJS](https://img.shields.io/badge/AngularJS-DD0031?style=flat-square&logo=angular&logoColor=white) |
+| **Backend** | ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![NHibernate](https://img.shields.io/badge/NHibernate-59666C?style=flat-square) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) |
+| **Databases & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| **Testing & DevOps** | ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white) |
